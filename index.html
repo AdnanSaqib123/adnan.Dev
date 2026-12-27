@@ -9,7 +9,8 @@
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
 </head>
 
-<body class="bg-[#f5f7ff] text-gray-800 leading-relaxed" style="font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;">
+<body class="bg-[#f5f7ff] text-gray-800 leading-relaxed"
+  style="font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;">
 
   <!-- Header -->
   <header class="bg-gradient-to-br from-[#4361ee] to-[#3a0ca3] text-white shadow-md sticky top-0 z-50">
@@ -19,22 +20,26 @@
       </div>
       <nav>
         <ul class="flex flex-wrap justify-center gap-6 list-none">
-          <li><a href="#home" class="text-white font-medium hover:text-[#4cc9f0] transition-colors">Home</a></li>
-          <li><a href="#experience" class="text-white font-medium hover:text-[#4cc9f0] transition-colors">Experience</a>
+          <li><a href="#home"
+              class="text-white font-medium hover:text-[#4cc9f0] hover:underline transition-colors">Home</a></li>
+          <li><a href="#experience"
+              class="text-white font-medium hover:text-[#4cc9f0] hover:underline transition-colors">Experience</a>
           </li>
-          <li><a href="#education" class="text-white font-medium hover:text-[#4cc9f0] transition-colors">Education</a>
+          <li><a href="#education"
+              class="text-white font-medium hover:text-[#4cc9f0] hover:underline transition-colors">Education</a>
           </li>
-          <li><a href="#skills" class="text-white font-medium hover:text-[#4cc9f0] transition-colors">Skills</a></li>
+          <li><a href="#skills"
+              class="text-white font-medium hover:text-[#4cc9f0] hover:underline transition-colors">Skills</a></li>
           <li><a href="#certificates"
-              class="text-white font-medium hover:text-[#4cc9f0] transition-colors">Certificates</a></li>
+              class="text-white font-medium hover:text-[#4cc9f0] hover:underline transition-colors">Certificates</a>
+          </li>
         </ul>
       </nav>
-      <div class="flex gap-3">
-        <a href="#contact"
-          class="px-5 py-2 rounded-full font-semibold border-2 border-white text-white hover:-translate-y-0.5 hover:shadow-lg transition-all">Contact</a>
-        <a href="#hire"
-          class="px-5 py-2 rounded-full font-semibold bg-[#f72585] border-2 border-[#f72585] text-white hover:-translate-y-0.5 hover:shadow-lg transition-all">Hire
-          Me</a>
+      <div class="justify-center align-center">
+        <a href="https://wa.me/923195923729" target="_blank"
+          class="px-2 py-2 rounded-full font-semibold bg-green-500 border-2 border-green-700 text-white hover:-translate-y-0.5 hover:shadow-lg transition-all">
+          <i class="fa-brands fa-whatsapp text-2xl"></i><span class="ml-1">Whatsapp</span>
+        </a>
       </div>
     </div>
   </header>
@@ -104,6 +109,29 @@
           <p class="text-gray-600 mt-1">
             Internship with software engineering tasks, contributing to projects and gaining practical experience.
           </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- My Work  -->
+  <section id="my-work" class="py-16">
+    <div class="w-[90%] max-w-6xl mx-auto px-4">
+      <div class="text-center mb-10">
+        <h2 class="text-5xl font-bold text-[#3a0ca3] mb-2">My Work</h2>
+        <p class="text-gray-500 max-w-xl mx-auto">Some of my projects and contributions</p>
+      </div>
+
+      <div class="max-w-3xl mx-auto grid grid-cols-1 sm:grid-cols-2 gap-6">
+        <div class="bg-white rounded-lg p-4 shadow-sm hover:shadow-md transition-shadow">
+          <img src="qams.png" alt="QAMS" class="w-full h-48 object-cover rounded-md mb-4">
+          <h4 class="text-lg font-semibold text-[#3a0ca3]">QAMS</h4>
+          <p class="text-gray-600 mt-1">A web application that designed to automate evaluation, streamline academic
+            record-keeping, and reduce paperwork for teachers and students.</p>
+          <a href="https://qams.free.laravel.cloud/" target="_blank">
+            <button class="bg-[#4361ee] text-white px-4 py-2 mt-2 rounded-md  hover:bg-[#3a0ca3] transition-colors">View
+              Project</button>
+          </a>
         </div>
       </div>
     </div>
